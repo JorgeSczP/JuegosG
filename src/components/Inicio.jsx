@@ -10,13 +10,7 @@ export default function Inicio() {
 
       <div
         className="min-h-screen flex flex-col justify-between"
-        style={{
-          fontFamily: "'Poppins', sans-serif",
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
+
       >
         {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/40" />
